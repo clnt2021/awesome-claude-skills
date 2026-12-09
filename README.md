@@ -215,6 +215,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 
 - [computer-forensics](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/computer-forensics) - Digital forensics analysis and investigation techniques.
 - [file-deletion](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/file-deletion) - Secure file deletion and data sanitization methods.
+- [imba-agent](https://github.com/IMBAwallet/agent-mcp/tree/main/skills/imba-agent) - Prepaid spend-only Agent Skill and Hosted MCPs (`https://imbawallet.com/mcp/docs` keyless + Ed25519 `/mcp/spend`) for virtual Visa/Mastercard cards, 150+ country travel eSIMs, 20,000+ gift cards, and KYT crypto address risk screening (`tron_usdt`, `eth`, `btc`) with structurally zero crypto-withdrawal endpoints.
 - [metadata-extraction](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/metadata-extraction) - Extract and analyze file metadata for forensic purposes.
 - [threat-hunting-with-sigma-rules](https://github.com/jthack/threat-hunting-with-sigma-rules-skill) - Use Sigma detection rules to hunt for threats and analyze security events.
 
